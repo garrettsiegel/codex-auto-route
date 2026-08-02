@@ -1,0 +1,7 @@
+interface:
+  display_name: "Auto Route"
+  short_description: "Route coding work by cost and complexity"
+  default_prompt: "Use $auto-route to complete this task with the lowest-cost adequate model and reasoning effort."
+
+policy:
+  allow_implicit_invocation: true
