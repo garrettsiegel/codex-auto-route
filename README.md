@@ -46,3 +46,5 @@ Auto Route raises capability only after verification exposes a real miss, the ta
 ## License
 
 MIT
+
+Skill by [Garrett Siegel](https://garrettsiegel.com/).
